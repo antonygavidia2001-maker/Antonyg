@@ -1,0 +1,10 @@
+{
+  "name": "Domingo y Hábitos",
+  "description": "Tu compañero canino para construir hábitos diarios, mantener rachas y registrar pruebas de vida con Domingo.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
